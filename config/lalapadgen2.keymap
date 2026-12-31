@@ -119,20 +119,20 @@
         DEFAULT_MAC_LAYER {
             display-name = "Default_for_Mac";
             bindings = <
-&kp Q              &kp W       &kp E         &kp R         &kp T                                    &kp Y          &kp U          &kp I                 &kp O          &kp P
-&kp A              &kp S       &kp D         &kp F         &kp G                                    &kp H          &kp J          &kp K                 &kp L          &mt2 EQUAL MINUS
-&mt2 LEFT_SHIFT Z  &kp X       &kp C         &kp V         &kp B                                    &kp N          &kp M          &kp COMMA             &kp PERIOD     &mt2 RIGHT_SHIFT SLASH
-&kp TAB            &kp LCTRL   &kp LEFT_ALT  &kp LEFT_WIN  &lt 2 SPACE   &kp ESC       &lt 3 ENTER  &kp BACKSPACE  &kp BACKSPACE  &kp LG(LS(NUMBER_4))  &kp BACKSLASH  &kp F12
-                   &kp C_MUTE  &kp RIGHT     &kp C_VOL_DN  &kp LEFT      &kp C_VOL_UP  &kp UP       &kp LEFT       &kp DOWN       &kp RIGHT             &none
-&mkp LCLK          &mkp RCLK   &mkp MCLK                                                                                          &mkp LCLK             &mkp RCLK      &mkp MCLK
-&mkp MB4           &mkp MB5    &kp LC(UP)    &kp F11       &kp LEFT_WIN                             &mkp MB4       &mkp MB5       &kp LC(UP)            &kp F11        &kp LEFT_WIN
+&mt LG(LS(NUMBER_4)) Q  &kp W       &kp E         &kp R         &kp T                                    &kp Y          &kp U          &kp I                 &kp O          &kp P
+&kp A                   &kp S       &kp D         &kp F         &kp G                                    &kp H          &kp J          &kp K                 &kp L          &mt2 EQUAL MINUS
+&mt2 LEFT_SHIFT Z       &kp X       &kp C         &kp V         &kp B                                    &kp N          &kp M          &kp COMMA             &kp PERIOD     &mt2 RIGHT_SHIFT SLASH
+&kp TAB                 &kp LCTRL   &kp LEFT_ALT  &kp LEFT_WIN  &lt 2 SPACE   &kp ESC       &lt 3 ENTER  &kp BACKSPACE  &kp BACKSPACE  &kp LG(LS(NUMBER_4))  &kp BACKSLASH  &kp F12
+                        &kp C_MUTE  &kp RIGHT     &kp C_VOL_DN  &kp LEFT      &kp C_VOL_UP  &kp UP       &kp LEFT       &kp DOWN       &kp RIGHT             &none
+&mkp LCLK               &mkp RCLK   &mkp MCLK                                                                                          &mkp LCLK             &mkp RCLK      &mkp MCLK
+&mkp MB4                &mkp MB5    &kp LC(UP)    &kp F11       &kp LEFT_WIN                             &mkp MB4       &mkp MB5       &kp LC(UP)            &kp F11        &kp LEFT_WIN
             >;
         };
 
         DEFAULT_WIN_LAYER {
             display-name = "Default_for_Win";
             bindings = <
-&kp Q              &kp W         &kp E          &kp R         &kp T                               &kp Y     &kp U     &kp I        &kp O       &kp P
+&mt PRINTSCREEN Q  &kp W         &kp E          &kp R         &kp T                               &kp Y     &kp U     &kp I        &kp O       &kp P
 &kp A              &kp S         &kp D          &kp F         &kp G                               &kp H     &kp J     &kp K        &kp L       &mt2 EQUAL MINUS
 &mt2 LEFT_SHIFT Z  &kp X         &kp C          &kp V         &kp B                               &kp N     &kp M     &kp COMMA    &kp PERIOD  &mt2 RIGHT_SHIFT SLASH
 &trans             &kp LEFT_WIN  &trans         &kp LCTRL     &trans        &trans        &trans  &trans    &trans    &trans       &trans      &trans
