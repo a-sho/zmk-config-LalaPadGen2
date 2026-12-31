@@ -97,7 +97,7 @@
 
         COMBO_DEL {
             bindings = <&kp DELETE>;
-            key-positions = <9 9 8>;
+            key-positions = <8 9>;
         };
 
         COMBO_NewFolder_Mac {
